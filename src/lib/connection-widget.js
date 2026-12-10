@@ -85,7 +85,11 @@ export const startConnectionWidget = locale => {
     if (locale) language = locale;
     return loadScript()
         .then(api => {
-            if (!widget) {
+            if (widget) {
+                // The Blocks container mounts again when the editor's
+                // language changes: the widget stays, its language follows.
+                widget.setLanguage(language);
+            } else {
                 widget = api;
                 mounted = api.mount({language});
                 api.startBlocksHost({loadRuntimeHex});

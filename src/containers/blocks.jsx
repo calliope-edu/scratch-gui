@@ -8,6 +8,12 @@ import VMScratchBlocks from '../lib/blocks';
 import VM from 'scratch-vm';
 
 import log from '../lib/log.js';
+import {
+    connectionWidgetEnabled,
+    openConnectionPanel,
+    setConnectionWidgetLanguage,
+    startConnectionWidget
+} from '../lib/connection-widget.js';
 import Prompt from './prompt.jsx';
 import BlocksComponent from '../components/blocks/blocks.jsx';
 import ExtensionLibrary from './extension-library.jsx';
@@ -111,6 +117,13 @@ class Blocks extends React.Component {
         this.ScratchBlocks.recordSoundCallback = this.handleOpenSoundRecorder;
 
         this.iframeBridge = getIframeBridgeConfig();
+        // Who connects the Calliope mini: the page around the editor when it is
+        // framed (Calliope Campus), the connection widget in this page when it
+        // runs on its own address (lib/connection-widget.js). Either way the
+        // editor's device library is scratch-vm's CalliopeRemote, a puppet of
+        // that host; only the project bridge needs a parent.
+        this.ownConnectionWidget = !this.iframeBridge.enabled && connectionWidgetEnabled();
+        this.deviceHosted = this.iframeBridge.enabled || this.ownConnectionWidget;
         this.pendingProjectLoad = null;
         this.bridgeLoadInFlight = false;
         this.bridgeLastLoadedProject = null;
@@ -237,6 +250,16 @@ class Blocks extends React.Component {
             };
 
             checkReady();
+        } else if (this.ownConnectionWidget) {
+            startConnectionWidget(this.props.locale);
+            const checkWorkspace = () => {
+                if (this.workspace && this.props.vm.runtime.targets.length > 0) {
+                    this.ensureControllerConnection();
+                } else {
+                    setTimeout(checkWorkspace, 100);
+                }
+            };
+            checkWorkspace();
         }
     }
     shouldComponentUpdate(nextProps, nextState) {
@@ -254,6 +277,9 @@ class Blocks extends React.Component {
         );
     }
     componentDidUpdate(prevProps) {
+        if (this.ownConnectionWidget && prevProps.locale !== this.props.locale) {
+            setConnectionWidgetLanguage(this.props.locale);
+        }
         // If any modals are open, call hideChaff to close z-indexed field editors
         if (this.props.anyModalVisible && !prevProps.anyModalVisible) {
             this.ScratchBlocks.hideChaff();
@@ -590,7 +616,7 @@ class Blocks extends React.Component {
         // Make the connect deterministic + idempotent: ensure the extension is
         // loaded, then scan once. Shares the controllerScanned guard with
         // handleExtensionAdded so the two paths never double-scan.
-        if (!this.iframeBridge.enabled || !this.props.vm) {
+        if (!this.deviceHosted || !this.props.vm) {
             return;
         }
         const vm = this.props.vm;
@@ -897,8 +923,7 @@ class Blocks extends React.Component {
         // user click required. CalliopeRemote never opens a chooser
         // or touches Web Bluetooth; it just postMessages.
         if (
-            this.iframeBridge &&
-            this.iframeBridge.enabled &&
+            this.deviceHosted &&
             categoryInfo &&
             categoryInfo.id
         ) {
@@ -995,6 +1020,21 @@ class Blocks extends React.Component {
                     console.warn('[controller] scanForPeripheral failed', err);
                 }
             }
+            return;
+        }
+        if (this.ownConnectionWidget) {
+            // On its own address the widget in this page owns the connection:
+            // its panel takes the place of Scratch's connection modal.
+            const vm = this.props.vm;
+            if (vm && !vm.getPeripheralIsConnected(extensionId)) {
+                try {
+                    vm.scanForPeripheral(extensionId);
+                } catch (err) {
+                    // eslint-disable-next-line no-console
+                    console.warn('[controller] scanForPeripheral failed', err);
+                }
+            }
+            openConnectionPanel();
             return;
         }
         this.props.onOpenConnectionModal(extensionId);

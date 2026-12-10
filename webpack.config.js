@@ -27,6 +27,17 @@ const STATIC_PATH = process.env.STATIC_PATH || '/static';
 const CAMPUS_DIST = Boolean(process.env.CAMPUS_DIST);
 const PUBLIC_PATH = process.env.PUBLIC_PATH || '';
 
+// The Calliope connection widget's prebuilt script, served next to the editor
+// as connection-widget/ for the editor on its own address
+// (src/lib/connection-widget.js; docs/connection-widget.md). CONNECTION_WIDGET_DIR
+// names a directory holding connection-widget.js: the calliope-build workflow
+// builds it from the widget repository, locally it is a widget checkout's
+// dist/bundle (pnpm build:bundle). Without it the editor runs without a
+// device. Never in the Campus build: Campus has the widget itself.
+const CONNECTION_WIDGET_DIR = !CAMPUS_DIST && process.env.CONNECTION_WIDGET_DIR ?
+    path.resolve(process.env.CONNECTION_WIDGET_DIR) :
+    null;
+
 const base = {
     mode: process.env.NODE_ENV === 'production' ? 'production' : 'development',
     devtool: CAMPUS_DIST ? false : 'cheap-module-source-map',
@@ -263,6 +274,15 @@ module.exports = [
                     }
                 ]
             }),
+            ...(CONNECTION_WIDGET_DIR ? [new CopyWebpackPlugin({
+                patterns: [
+                    {
+                        from: 'connection-widget.{js,js.map}',
+                        context: CONNECTION_WIDGET_DIR,
+                        to: 'connection-widget'
+                    }
+                ]
+            })] : []),
             new CopyWebpackPlugin({
                 patterns: [
                     {

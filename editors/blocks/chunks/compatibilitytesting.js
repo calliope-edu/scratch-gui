@@ -19014,28 +19014,29 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var scratch_vm__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! scratch-vm */ "./node_modules/scratch-vm/src/index.js");
 /* harmony import */ var scratch_vm__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(scratch_vm__WEBPACK_IMPORTED_MODULE_7__);
 /* harmony import */ var _lib_log_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../lib/log.js */ "./src/lib/log.js");
-/* harmony import */ var _prompt_jsx__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./prompt.jsx */ "./src/containers/prompt.jsx");
-/* harmony import */ var _components_blocks_blocks_jsx__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../components/blocks/blocks.jsx */ "./src/components/blocks/blocks.jsx");
-/* harmony import */ var _extension_library_jsx__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./extension-library.jsx */ "./src/containers/extension-library.jsx");
-/* harmony import */ var _lib_libraries_extensions_index_jsx__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../lib/libraries/extensions/index.jsx */ "./src/lib/libraries/extensions/index.jsx");
-/* harmony import */ var _custom_procedures_jsx__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./custom-procedures.jsx */ "./src/containers/custom-procedures.jsx");
-/* harmony import */ var _lib_error_boundary_hoc_jsx__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ../lib/error-boundary-hoc.jsx */ "./src/lib/error-boundary-hoc.jsx");
-/* harmony import */ var _lib_layout_constants__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ../lib/layout-constants */ "./src/lib/layout-constants.js");
-/* harmony import */ var _lib_drop_area_hoc_jsx__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ../lib/drop-area-hoc.jsx */ "./src/lib/drop-area-hoc.jsx");
-/* harmony import */ var _lib_drag_constants__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ../lib/drag-constants */ "./src/lib/drag-constants.js");
-/* harmony import */ var _lib_define_dynamic_block__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ../lib/define-dynamic-block */ "./src/lib/define-dynamic-block.js");
-/* harmony import */ var _lib_themes__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ../lib/themes */ "./src/lib/themes/index.js");
-/* harmony import */ var _lib_themes_blockHelpers__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ../lib/themes/blockHelpers */ "./src/lib/themes/blockHelpers.js");
-/* harmony import */ var react_redux__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! react-redux */ "./node_modules/react-redux/es/index.js");
-/* harmony import */ var _reducers_toolbox__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ../reducers/toolbox */ "./src/reducers/toolbox.js");
-/* harmony import */ var _reducers_color_picker__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ../reducers/color-picker */ "./src/reducers/color-picker.js");
-/* harmony import */ var _reducers_modals__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ../reducers/modals */ "./src/reducers/modals.js");
-/* harmony import */ var _reducers_custom_procedures__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! ../reducers/custom-procedures */ "./src/reducers/custom-procedures.js");
-/* harmony import */ var _reducers_connection_modal__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(/*! ../reducers/connection-modal */ "./src/reducers/connection-modal.js");
-/* harmony import */ var _reducers_workspace_metrics__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__(/*! ../reducers/workspace-metrics */ "./src/reducers/workspace-metrics.js");
-/* harmony import */ var _reducers_time_travel__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(/*! ../reducers/time-travel */ "./src/reducers/time-travel.js");
-/* harmony import */ var _reducers_editor_tab__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(/*! ../reducers/editor-tab */ "./src/reducers/editor-tab.js");
-/* harmony import */ var _lib_iframe_js__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(/*! ../lib/iframe.js */ "./src/lib/iframe.js");
+/* harmony import */ var _lib_connection_widget_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../lib/connection-widget.js */ "./src/lib/connection-widget.js");
+/* harmony import */ var _prompt_jsx__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./prompt.jsx */ "./src/containers/prompt.jsx");
+/* harmony import */ var _components_blocks_blocks_jsx__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../components/blocks/blocks.jsx */ "./src/components/blocks/blocks.jsx");
+/* harmony import */ var _extension_library_jsx__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./extension-library.jsx */ "./src/containers/extension-library.jsx");
+/* harmony import */ var _lib_libraries_extensions_index_jsx__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ../lib/libraries/extensions/index.jsx */ "./src/lib/libraries/extensions/index.jsx");
+/* harmony import */ var _custom_procedures_jsx__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./custom-procedures.jsx */ "./src/containers/custom-procedures.jsx");
+/* harmony import */ var _lib_error_boundary_hoc_jsx__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ../lib/error-boundary-hoc.jsx */ "./src/lib/error-boundary-hoc.jsx");
+/* harmony import */ var _lib_layout_constants__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ../lib/layout-constants */ "./src/lib/layout-constants.js");
+/* harmony import */ var _lib_drop_area_hoc_jsx__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ../lib/drop-area-hoc.jsx */ "./src/lib/drop-area-hoc.jsx");
+/* harmony import */ var _lib_drag_constants__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ../lib/drag-constants */ "./src/lib/drag-constants.js");
+/* harmony import */ var _lib_define_dynamic_block__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ../lib/define-dynamic-block */ "./src/lib/define-dynamic-block.js");
+/* harmony import */ var _lib_themes__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ../lib/themes */ "./src/lib/themes/index.js");
+/* harmony import */ var _lib_themes_blockHelpers__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ../lib/themes/blockHelpers */ "./src/lib/themes/blockHelpers.js");
+/* harmony import */ var react_redux__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! react-redux */ "./node_modules/react-redux/es/index.js");
+/* harmony import */ var _reducers_toolbox__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ../reducers/toolbox */ "./src/reducers/toolbox.js");
+/* harmony import */ var _reducers_color_picker__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ../reducers/color-picker */ "./src/reducers/color-picker.js");
+/* harmony import */ var _reducers_modals__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! ../reducers/modals */ "./src/reducers/modals.js");
+/* harmony import */ var _reducers_custom_procedures__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(/*! ../reducers/custom-procedures */ "./src/reducers/custom-procedures.js");
+/* harmony import */ var _reducers_connection_modal__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__(/*! ../reducers/connection-modal */ "./src/reducers/connection-modal.js");
+/* harmony import */ var _reducers_workspace_metrics__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(/*! ../reducers/workspace-metrics */ "./src/reducers/workspace-metrics.js");
+/* harmony import */ var _reducers_time_travel__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(/*! ../reducers/time-travel */ "./src/reducers/time-travel.js");
+/* harmony import */ var _reducers_editor_tab__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(/*! ../reducers/editor-tab */ "./src/reducers/editor-tab.js");
+/* harmony import */ var _lib_iframe_js__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(/*! ../lib/iframe.js */ "./src/lib/iframe.js");
 var _excluded = ["anyModalVisible", "canUseCloud", "customProceduresVisible", "extensionLibraryVisible", "options", "stageSize", "vm", "isRtl", "isVisible", "onActivateColorPicker", "onOpenConnectionModal", "onOpenSoundRecorder", "updateToolboxState", "onActivateCustomProcedures", "onRequestCloseExtensionLibrary", "onRequestCloseCustomProcedures", "toolboxXML", "updateMetrics", "useCatBlocks", "workspaceMetrics"];
 function _extends() { _extends = Object.assign || function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
 function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
@@ -19085,6 +19086,7 @@ function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.g
 
 
 
+
 var addFunctionListener = function addFunctionListener(object, property, callback) {
   var oldFn = object[property];
   object[property] = function () {
@@ -19096,7 +19098,7 @@ var addFunctionListener = function addFunctionListener(object, property, callbac
     return result;
   };
 };
-var DroppableBlocks = Object(_lib_drop_area_hoc_jsx__WEBPACK_IMPORTED_MODULE_16__["default"])([_lib_drag_constants__WEBPACK_IMPORTED_MODULE_17__["default"].BACKPACK_CODE])(_components_blocks_blocks_jsx__WEBPACK_IMPORTED_MODULE_10__["default"]);
+var DroppableBlocks = Object(_lib_drop_area_hoc_jsx__WEBPACK_IMPORTED_MODULE_17__["default"])([_lib_drag_constants__WEBPACK_IMPORTED_MODULE_18__["default"].BACKPACK_CODE])(_components_blocks_blocks_jsx__WEBPACK_IMPORTED_MODULE_11__["default"]);
 var Blocks = /*#__PURE__*/function (_React$Component) {
   _inherits(Blocks, _React$Component);
   var _super = _createSuper(Blocks);
@@ -19109,7 +19111,14 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
     _this.ScratchBlocks.prompt = _this.handlePromptStart;
     _this.ScratchBlocks.statusButtonCallback = _this.handleConnectionModalStart;
     _this.ScratchBlocks.recordSoundCallback = _this.handleOpenSoundRecorder;
-    _this.iframeBridge = Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_30__["getIframeBridgeConfig"])();
+    _this.iframeBridge = Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_31__["getIframeBridgeConfig"])();
+    // Who connects the Calliope mini: the page around the editor when it is
+    // framed (Calliope Campus), the connection widget in this page when it
+    // runs on its own address (lib/connection-widget.js). Either way the
+    // editor's device library is scratch-vm's CalliopeRemote, a puppet of
+    // that host; only the project bridge needs a parent.
+    _this.ownConnectionWidget = !_this.iframeBridge.enabled && Object(_lib_connection_widget_js__WEBPACK_IMPORTED_MODULE_9__["connectionWidgetEnabled"])();
+    _this.deviceHosted = _this.iframeBridge.enabled || _this.ownConnectionWidget;
     _this.pendingProjectLoad = null;
     _this.bridgeLoadInFlight = false;
     _this.bridgeLastLoadedProject = null;
@@ -19137,7 +19146,7 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
       var workspaceConfig = lodash_defaultsdeep__WEBPACK_IMPORTED_MODULE_2___default()({}, Blocks.defaultOptions, this.props.options, {
         rtl: this.props.isRtl,
         toolbox: this.props.toolboxXML,
-        colours: Object(_lib_themes__WEBPACK_IMPORTED_MODULE_19__["getColorsForTheme"])(this.props.theme),
+        colours: Object(_lib_themes__WEBPACK_IMPORTED_MODULE_20__["getColorsForTheme"])(this.props.theme),
         toolboxPosition: 2
       });
       this.workspace = this.ScratchBlocks.inject(this.blocks, workspaceConfig);
@@ -19196,6 +19205,16 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
           }
         };
         checkReady();
+      } else if (this.ownConnectionWidget) {
+        Object(_lib_connection_widget_js__WEBPACK_IMPORTED_MODULE_9__["startConnectionWidget"])(this.props.locale);
+        var checkWorkspace = function checkWorkspace() {
+          if (_this2.workspace && _this2.props.vm.runtime.targets.length > 0) {
+            _this2.ensureControllerConnection();
+          } else {
+            setTimeout(checkWorkspace, 100);
+          }
+        };
+        checkWorkspace();
       }
     }
   }, {
@@ -19206,6 +19225,9 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
   }, {
     key: "componentDidUpdate",
     value: function componentDidUpdate(prevProps) {
+      if (this.ownConnectionWidget && prevProps.locale !== this.props.locale) {
+        Object(_lib_connection_widget_js__WEBPACK_IMPORTED_MODULE_9__["setConnectionWidgetLanguage"])(this.props.locale);
+      }
       // If any modals are open, call hideChaff to close z-indexed field editors
       if (this.props.anyModalVisible && !prevProps.anyModalVisible) {
         this.ScratchBlocks.hideChaff();
@@ -19356,11 +19378,11 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
   }, {
     key: "handleWindowMessage",
     value: function handleWindowMessage(event) {
-      if (!this.iframeBridge.enabled || !Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_30__["isParentMessage"])(event, this.iframeBridge)) {
+      if (!this.iframeBridge.enabled || !Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_31__["isParentMessage"])(event, this.iframeBridge)) {
         return;
       }
       var message = event.data;
-      if (!message || _typeof(message) !== 'object' || !Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_30__["isBridgePayloadForInstance"])(message, this.iframeBridge)) {
+      if (!message || _typeof(message) !== 'object' || !Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_31__["isBridgePayloadForInstance"])(message, this.iframeBridge)) {
         return;
       }
       if (message.type === 'blocks.ping') {
@@ -19430,7 +19452,7 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
         return;
       }
       this.bridgeReadySent = true;
-      Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_30__["postParentMessage"])(Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_30__["createBridgeMessage"])({
+      Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_31__["postParentMessage"])(Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_31__["createBridgeMessage"])({
         type: 'blocks.ready',
         instanceId: this.iframeBridge.instanceId
       }), this.iframeBridge);
@@ -19451,7 +19473,7 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
       var variant = message.variant === 'dal' ? 'dal' : 'codal';
       var file = variant === 'dal' ? 'blocks-dal.hex' : 'blocks.hex';
       var reply = function reply(hex, error) {
-        Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_30__["postParentMessage"])(Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_30__["createBridgeMessage"])({
+        Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_31__["postParentMessage"])(Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_31__["createBridgeMessage"])({
           type: 'blocks.runtimeHex',
           instanceId: _this6.iframeBridge.instanceId,
           data: {
@@ -19499,7 +19521,7 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
       // Make the connect deterministic + idempotent: ensure the extension is
       // loaded, then scan once. Shares the controllerScanned guard with
       // handleExtensionAdded so the two paths never double-scan.
-      if (!this.iframeBridge.enabled || !this.props.vm) {
+      if (!this.deviceHosted || !this.props.vm) {
         return;
       }
       var vm = this.props.vm;
@@ -19554,7 +19576,7 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
         return;
       }
       this.bridgeLastPostedProject = serializedProject;
-      Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_30__["postParentMessage"])(Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_30__["createBridgeMessage"])({
+      Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_31__["postParentMessage"])(Object(_lib_iframe_js__WEBPACK_IMPORTED_MODULE_31__["createBridgeMessage"])({
         type: 'blocks.updateProject',
         data: project,
         instanceId: this.iframeBridge.instanceId
@@ -19650,8 +19672,8 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
         var stageCostumes = stage.getCostumes();
         var targetCostumes = target.getCostumes();
         var targetSounds = target.getSounds();
-        var dynamicBlocksXML = Object(_lib_themes_blockHelpers__WEBPACK_IMPORTED_MODULE_20__["injectExtensionCategoryTheme"])(this.props.vm.runtime.getBlocksXML(target), this.props.theme);
-        return Object(_lib_make_toolbox_xml__WEBPACK_IMPORTED_MODULE_3__["default"])(false, target.isStage, target.id, dynamicBlocksXML, targetCostumes[targetCostumes.length - 1].name, stageCostumes[stageCostumes.length - 1].name, targetSounds.length > 0 ? targetSounds[targetSounds.length - 1].name : '', Object(_lib_themes__WEBPACK_IMPORTED_MODULE_19__["getColorsForTheme"])(this.props.theme));
+        var dynamicBlocksXML = Object(_lib_themes_blockHelpers__WEBPACK_IMPORTED_MODULE_21__["injectExtensionCategoryTheme"])(this.props.vm.runtime.getBlocksXML(target), this.props.theme);
+        return Object(_lib_make_toolbox_xml__WEBPACK_IMPORTED_MODULE_3__["default"])(false, target.isStage, target.id, dynamicBlocksXML, targetCostumes[targetCostumes.length - 1].name, stageCostumes[stageCostumes.length - 1].name, targetSounds.length > 0 ? targetSounds[targetSounds.length - 1].name : '', Object(_lib_themes__WEBPACK_IMPORTED_MODULE_20__["getColorsForTheme"])(this.props.theme));
       } catch (_unused) {
         return null;
       }
@@ -19746,7 +19768,7 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
             if (blockInfo.info && blockInfo.info.isDynamic) {
               dynamicBlocksInfo.push(blockInfo);
             } else if (blockInfo.json) {
-              staticBlocksJson.push(Object(_lib_themes_blockHelpers__WEBPACK_IMPORTED_MODULE_20__["injectExtensionBlockTheme"])(blockInfo.json, _this11.props.theme));
+              staticBlocksJson.push(Object(_lib_themes_blockHelpers__WEBPACK_IMPORTED_MODULE_21__["injectExtensionBlockTheme"])(blockInfo.json, _this11.props.theme));
             }
             // otherwise it's a non-block entry such as '---'
           });
@@ -19756,7 +19778,7 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
             // The factory should only know static info about the block: the category info and the opcode.
             // Anything else will be picked up from the XML attached to the block instance.
             var extendedOpcode = "".concat(categoryInfo.id, "_").concat(blockInfo.info.opcode);
-            var blockDefinition = Object(_lib_define_dynamic_block__WEBPACK_IMPORTED_MODULE_18__["default"])(_this11.ScratchBlocks, categoryInfo, blockInfo, extendedOpcode);
+            var blockDefinition = Object(_lib_define_dynamic_block__WEBPACK_IMPORTED_MODULE_19__["default"])(_this11.ScratchBlocks, categoryInfo, blockInfo, extendedOpcode);
             _this11.ScratchBlocks.Blocks[extendedOpcode] = blockDefinition;
           });
         }
@@ -19782,12 +19804,12 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
       // peripheral as connected — no "Connect" button shown, no
       // user click required. CalliopeRemote never opens a chooser
       // or touches Web Bluetooth; it just postMessages.
-      if (this.iframeBridge && this.iframeBridge.enabled && categoryInfo && categoryInfo.id) {
+      if (this.deviceHosted && categoryInfo && categoryInfo.id) {
         if (!this.controllerScanned) {
           this.controllerScanned = new Set();
         }
         if (!this.controllerScanned.has(categoryInfo.id)) {
-          var extensionMeta = _lib_libraries_extensions_index_jsx__WEBPACK_IMPORTED_MODULE_12__["default"].find(function (ext) {
+          var extensionMeta = _lib_libraries_extensions_index_jsx__WEBPACK_IMPORTED_MODULE_13__["default"].find(function (ext) {
             return ext.extensionId === categoryInfo.id;
           });
           if (extensionMeta && extensionMeta.launchPeripheralConnectionFlow) {
@@ -19816,7 +19838,7 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
     key: "handleCategorySelected",
     value: function handleCategorySelected(categoryId) {
       var _this12 = this;
-      var extension = _lib_libraries_extensions_index_jsx__WEBPACK_IMPORTED_MODULE_12__["default"].find(function (ext) {
+      var extension = _lib_libraries_extensions_index_jsx__WEBPACK_IMPORTED_MODULE_13__["default"].find(function (ext) {
         return ext.extensionId === categoryId;
       });
       if (extension && extension.launchPeripheralConnectionFlow) {
@@ -19887,6 +19909,21 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
             console.warn('[controller] scanForPeripheral failed', err);
           }
         }
+        return;
+      }
+      if (this.ownConnectionWidget) {
+        // On its own address the widget in this page owns the connection:
+        // its panel takes the place of Scratch's connection modal.
+        var _vm = this.props.vm;
+        if (_vm && !_vm.getPeripheralIsConnected(extensionId)) {
+          try {
+            _vm.scanForPeripheral(extensionId);
+          } catch (err) {
+            // eslint-disable-next-line no-console
+            console.warn('[controller] scanForPeripheral failed', err);
+          }
+        }
+        Object(_lib_connection_widget_js__WEBPACK_IMPORTED_MODULE_9__["openConnectionPanel"])();
         return;
       }
       this.props.onOpenConnectionModal(extensionId);
@@ -19972,7 +20009,7 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
       return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_5___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_5___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_5___default.a.createElement(DroppableBlocks, _extends({
         componentRef: this.setBlocks,
         onDrop: this.handleDrop
-      }, props)), this.state.prompt ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_5___default.a.createElement(_prompt_jsx__WEBPACK_IMPORTED_MODULE_9__["default"], {
+      }, props)), this.state.prompt ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_5___default.a.createElement(_prompt_jsx__WEBPACK_IMPORTED_MODULE_10__["default"], {
         defaultValue: this.state.prompt.defaultValue,
         isStage: vm.runtime.getEditingTarget().isStage,
         showListMessage: this.state.prompt.varType === this.ScratchBlocks.LIST_VARIABLE_TYPE,
@@ -19983,11 +20020,11 @@ var Blocks = /*#__PURE__*/function (_React$Component) {
         vm: vm,
         onCancel: this.handlePromptClose,
         onOk: this.handlePromptCallback
-      }) : null, extensionLibraryVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_5___default.a.createElement(_extension_library_jsx__WEBPACK_IMPORTED_MODULE_11__["default"], {
+      }) : null, extensionLibraryVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_5___default.a.createElement(_extension_library_jsx__WEBPACK_IMPORTED_MODULE_12__["default"], {
         vm: vm,
         onCategorySelected: this.handleCategorySelected,
         onRequestClose: onRequestCloseExtensionLibrary
-      }) : null, customProceduresVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_5___default.a.createElement(_custom_procedures_jsx__WEBPACK_IMPORTED_MODULE_13__["default"], {
+      }) : null, customProceduresVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_5___default.a.createElement(_custom_procedures_jsx__WEBPACK_IMPORTED_MODULE_14__["default"], {
         options: {
           media: options.media
         },
@@ -20022,8 +20059,8 @@ Blocks.propTypes = {
     comments: prop_types__WEBPACK_IMPORTED_MODULE_4___default.a.bool,
     collapse: prop_types__WEBPACK_IMPORTED_MODULE_4___default.a.bool
   }),
-  stageSize: prop_types__WEBPACK_IMPORTED_MODULE_4___default.a.oneOf(Object.keys(_lib_layout_constants__WEBPACK_IMPORTED_MODULE_15__["STAGE_DISPLAY_SIZES"])).isRequired,
-  theme: prop_types__WEBPACK_IMPORTED_MODULE_4___default.a.oneOf(Object.keys(_lib_themes__WEBPACK_IMPORTED_MODULE_19__["themeMap"])),
+  stageSize: prop_types__WEBPACK_IMPORTED_MODULE_4___default.a.oneOf(Object.keys(_lib_layout_constants__WEBPACK_IMPORTED_MODULE_16__["STAGE_DISPLAY_SIZES"])).isRequired,
+  theme: prop_types__WEBPACK_IMPORTED_MODULE_4___default.a.oneOf(Object.keys(_lib_themes__WEBPACK_IMPORTED_MODULE_20__["themeMap"])),
   toolboxXML: prop_types__WEBPACK_IMPORTED_MODULE_4___default.a.string,
   updateMetrics: prop_types__WEBPACK_IMPORTED_MODULE_4___default.a.func,
   updateToolboxState: prop_types__WEBPACK_IMPORTED_MODULE_4___default.a.func,
@@ -20037,7 +20074,7 @@ Blocks.defaultOptions = {
   zoom: {
     controls: true,
     wheel: true,
-    startScale: _lib_layout_constants__WEBPACK_IMPORTED_MODULE_15__["BLOCKS_DEFAULT_SCALE"]
+    startScale: _lib_layout_constants__WEBPACK_IMPORTED_MODULE_16__["BLOCKS_DEFAULT_SCALE"]
   },
   grid: {
     spacing: 40,
@@ -20051,7 +20088,7 @@ Blocks.defaultOptions = {
 Blocks.defaultProps = {
   isVisible: true,
   options: Blocks.defaultOptions,
-  theme: _lib_themes__WEBPACK_IMPORTED_MODULE_19__["DEFAULT_THEME"]
+  theme: _lib_themes__WEBPACK_IMPORTED_MODULE_20__["DEFAULT_THEME"]
 };
 var mapStateToProps = function mapStateToProps(state) {
   return {
@@ -20065,40 +20102,40 @@ var mapStateToProps = function mapStateToProps(state) {
     toolboxXML: state.scratchGui.toolbox.toolboxXML,
     customProceduresVisible: state.scratchGui.customProcedures.active,
     workspaceMetrics: state.scratchGui.workspaceMetrics,
-    useCatBlocks: Object(_reducers_time_travel__WEBPACK_IMPORTED_MODULE_28__["isTimeTravel2020"])(state)
+    useCatBlocks: Object(_reducers_time_travel__WEBPACK_IMPORTED_MODULE_29__["isTimeTravel2020"])(state)
   };
 };
 var mapDispatchToProps = function mapDispatchToProps(dispatch) {
   return {
     onActivateColorPicker: function onActivateColorPicker(callback) {
-      return dispatch(Object(_reducers_color_picker__WEBPACK_IMPORTED_MODULE_23__["activateColorPicker"])(callback));
+      return dispatch(Object(_reducers_color_picker__WEBPACK_IMPORTED_MODULE_24__["activateColorPicker"])(callback));
     },
     onActivateCustomProcedures: function onActivateCustomProcedures(data, callback) {
-      return dispatch(Object(_reducers_custom_procedures__WEBPACK_IMPORTED_MODULE_25__["activateCustomProcedures"])(data, callback));
+      return dispatch(Object(_reducers_custom_procedures__WEBPACK_IMPORTED_MODULE_26__["activateCustomProcedures"])(data, callback));
     },
     onOpenConnectionModal: function onOpenConnectionModal(id) {
-      dispatch(Object(_reducers_connection_modal__WEBPACK_IMPORTED_MODULE_26__["setConnectionModalExtensionId"])(id));
-      dispatch(Object(_reducers_modals__WEBPACK_IMPORTED_MODULE_24__["openConnectionModal"])());
+      dispatch(Object(_reducers_connection_modal__WEBPACK_IMPORTED_MODULE_27__["setConnectionModalExtensionId"])(id));
+      dispatch(Object(_reducers_modals__WEBPACK_IMPORTED_MODULE_25__["openConnectionModal"])());
     },
     onOpenSoundRecorder: function onOpenSoundRecorder() {
-      dispatch(Object(_reducers_editor_tab__WEBPACK_IMPORTED_MODULE_29__["activateTab"])(_reducers_editor_tab__WEBPACK_IMPORTED_MODULE_29__["SOUNDS_TAB_INDEX"]));
-      dispatch(Object(_reducers_modals__WEBPACK_IMPORTED_MODULE_24__["openSoundRecorder"])());
+      dispatch(Object(_reducers_editor_tab__WEBPACK_IMPORTED_MODULE_30__["activateTab"])(_reducers_editor_tab__WEBPACK_IMPORTED_MODULE_30__["SOUNDS_TAB_INDEX"]));
+      dispatch(Object(_reducers_modals__WEBPACK_IMPORTED_MODULE_25__["openSoundRecorder"])());
     },
     onRequestCloseExtensionLibrary: function onRequestCloseExtensionLibrary() {
-      dispatch(Object(_reducers_modals__WEBPACK_IMPORTED_MODULE_24__["closeExtensionLibrary"])());
+      dispatch(Object(_reducers_modals__WEBPACK_IMPORTED_MODULE_25__["closeExtensionLibrary"])());
     },
     onRequestCloseCustomProcedures: function onRequestCloseCustomProcedures(data) {
-      dispatch(Object(_reducers_custom_procedures__WEBPACK_IMPORTED_MODULE_25__["deactivateCustomProcedures"])(data));
+      dispatch(Object(_reducers_custom_procedures__WEBPACK_IMPORTED_MODULE_26__["deactivateCustomProcedures"])(data));
     },
     updateToolboxState: function updateToolboxState(toolboxXML) {
-      dispatch(Object(_reducers_toolbox__WEBPACK_IMPORTED_MODULE_22__["updateToolbox"])(toolboxXML));
+      dispatch(Object(_reducers_toolbox__WEBPACK_IMPORTED_MODULE_23__["updateToolbox"])(toolboxXML));
     },
     updateMetrics: function updateMetrics(metrics) {
-      dispatch(Object(_reducers_workspace_metrics__WEBPACK_IMPORTED_MODULE_27__["updateMetrics"])(metrics));
+      dispatch(Object(_reducers_workspace_metrics__WEBPACK_IMPORTED_MODULE_28__["updateMetrics"])(metrics));
     }
   };
 };
-/* harmony default export */ __webpack_exports__["default"] = (Object(_lib_error_boundary_hoc_jsx__WEBPACK_IMPORTED_MODULE_14__["default"])('Blocks')(Object(react_redux__WEBPACK_IMPORTED_MODULE_21__["connect"])(mapStateToProps, mapDispatchToProps)(Blocks)));
+/* harmony default export */ __webpack_exports__["default"] = (Object(_lib_error_boundary_hoc_jsx__WEBPACK_IMPORTED_MODULE_15__["default"])('Blocks')(Object(react_redux__WEBPACK_IMPORTED_MODULE_22__["connect"])(mapStateToProps, mapDispatchToProps)(Blocks)));
 
 /***/ }),
 
@@ -31083,7 +31120,7 @@ var parseBuildInfo = function parseBuildInfo(json) {
     return fallback;
   }
 };
-var buildInfo = parseBuildInfo("{\"channel\":\"dev\",\"version\":\"calliope-main\",\"commit\":\"c471325074f276c1b385eb0fba78a50b301326ca\",\"builtAt\":\"2026-11-23T22:27:37Z\",\"ui\":null,\"widget\":null,\"libs\":{\"scratch-vm\":\"9115be5e796b340e87cd8ce0df5dc30575213c37\"}}");
+var buildInfo = parseBuildInfo("{\"channel\":\"dev\",\"version\":\"calliope-main\",\"commit\":\"039ba8d23ae4ce468f1116a85df448477750e400\",\"builtAt\":\"2026-12-11T09:37:44Z\",\"ui\":null,\"widget\":null,\"libs\":{\"scratch-vm\":\"9115be5e796b340e87cd8ce0df5dc30575213c37\"}}");
 var shortCommit = function shortCommit(commit) {
   return (commit || '').slice(0, 7);
 };
@@ -31705,6 +31742,145 @@ var mapStateToProps = function mapStateToProps(state) {
   };
 };
 /* harmony default export */ __webpack_exports__["default"] = (Object(react_redux__WEBPACK_IMPORTED_MODULE_1__["connect"])(mapStateToProps)(react_intl__WEBPACK_IMPORTED_MODULE_0__["IntlProvider"]));
+
+/***/ }),
+
+/***/ "./src/lib/connection-widget.js":
+/*!**************************************!*\
+  !*** ./src/lib/connection-widget.js ***!
+  \**************************************/
+/*! exports provided: connectionWidgetEnabled, loadRuntimeHex, startConnectionWidget, setConnectionWidgetLanguage, openConnectionPanel */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "connectionWidgetEnabled", function() { return connectionWidgetEnabled; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "loadRuntimeHex", function() { return loadRuntimeHex; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "startConnectionWidget", function() { return startConnectionWidget; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "setConnectionWidgetLanguage", function() { return setConnectionWidgetLanguage; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "openConnectionPanel", function() { return openConnectionPanel; });
+/* harmony import */ var _log__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./log */ "./src/lib/log.js");
+/* eslint-disable linebreak-style */
+
+/**
+ * The Calliope connection widget on the editor's own address
+ * (blocks.calliope.cc): the connect button, the connection banner and the
+ * widget's dialogs, and the host the editor's device library talks to.
+ *
+ * Framed (Calliope Campus) the page around the editor is the host and has
+ * the widget; the editor never loads it then. On its own, the editor loads
+ * the widget's prebuilt script, which the build puts next to the editor
+ * (`connection-widget/connection-widget.js`, see .github/workflows/calliope-build.yml
+ * and docs/connection-widget.md), and starts its in-page Blocks host:
+ * scratch-vm's CalliopeRemote then posts to this window instead of a parent,
+ * and the widget answers with the protocol Campus speaks.
+ *
+ * NOTE: promise chains, not async/await: scratch-gui transpiles to ES5
+ * without regenerator-runtime (see respondRuntimeHex in containers/blocks.jsx).
+ */
+
+
+var SCRIPT = 'connection-widget/connection-widget.js';
+var loading = null;
+var widget = null;
+var mounted = null;
+var language = 'de';
+
+/**
+ * Whether the editor hosts its own device connection: true on its own
+ * address, false inside a frame, where the page around it does.
+ * @returns {boolean} - true when not framed.
+ */
+var connectionWidgetEnabled = function connectionWidgetEnabled() {
+  return typeof window !== 'undefined' && window.parent === window;
+};
+
+// From where this build is served: / on its own host.
+// eslint-disable-next-line camelcase, no-undef
+var publicPath = function publicPath() {
+  return  true && __webpack_require__.p || '/';
+};
+var loadScript = function loadScript() {
+  if (loading) return loading;
+  loading = new Promise(function (resolve, reject) {
+    if (window.CalliopeConnectionWidget) {
+      resolve(window.CalliopeConnectionWidget);
+      return;
+    }
+    var script = document.createElement('script');
+    script.src = "".concat(publicPath()).concat(SCRIPT);
+    script.async = true;
+    script.onload = function () {
+      if (window.CalliopeConnectionWidget) resolve(window.CalliopeConnectionWidget);else reject(new Error("".concat(SCRIPT, " defines no CalliopeConnectionWidget")));
+    };
+    script.onerror = function () {
+      return reject(new Error("".concat(SCRIPT, " could not be loaded")));
+    };
+    document.head.appendChild(script);
+  });
+  return loading;
+};
+
+/**
+ * The Blocks runtime hex this build ships (static/microbit/), for the widget
+ * to transfer when the mini has no or an old Blocks program.
+ * @param {string} variant - 'codal' (mini 3) or 'dal' (mini 1/2).
+ * @returns {Promise<string>} - the hex as text.
+ */
+var loadRuntimeHex = function loadRuntimeHex(variant) {
+  var file = variant === 'dal' ? 'blocks-dal.hex' : 'blocks.hex';
+  // `no-store`: always the hex of this build, never an older cached one.
+  return fetch("".concat(publicPath(), "static/microbit/").concat(file), {
+    cache: 'no-store'
+  }).then(function (res) {
+    if (!res.ok) throw new Error("".concat(res.status, " ").concat(res.statusText));
+    return res.text();
+  });
+};
+
+/**
+ * Loads the widget and puts it on the page, once.
+ * @param {string} locale - the editor's language ('de', 'en', …).
+ * @returns {Promise<object|null>} - the widget's API, or null when it is
+ *   missing (a build without it: the editor then runs without a device).
+ */
+var startConnectionWidget = function startConnectionWidget(locale) {
+  if (!connectionWidgetEnabled()) return Promise.resolve(null);
+  if (locale) language = locale;
+  return loadScript().then(function (api) {
+    if (widget) {
+      // The Blocks container mounts again when the editor's
+      // language changes: the widget stays, its language follows.
+      widget.setLanguage(language);
+    } else {
+      widget = api;
+      mounted = api.mount({
+        language: language
+      });
+      api.startBlocksHost({
+        loadRuntimeHex: loadRuntimeHex
+      });
+    }
+    return widget;
+  }).catch(function (err) {
+    _log__WEBPACK_IMPORTED_MODULE_0__["default"].warn('[connection-widget] not available, the editor runs without a device:', err);
+    return null;
+  });
+};
+
+/**
+ * The widget's texts follow the editor's language (German, else English).
+ * @param {string} locale - the editor's language.
+ */
+var setConnectionWidgetLanguage = function setConnectionWidgetLanguage(locale) {
+  language = locale;
+  if (widget) widget.setLanguage(locale);
+};
+
+/** Opens the widget's connection panel (the editor's own connection button). */
+var openConnectionPanel = function openConnectionPanel() {
+  if (mounted) mounted.openPanel();
+};
 
 /***/ }),
 

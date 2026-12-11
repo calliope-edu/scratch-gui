@@ -85,28 +85,28 @@ define(['./workbox-74015f45'], (function (workbox) { 'use strict';
     "revision": "f9959495d430b281fe7b907b2b37b81c"
   }, {
     "url": "chunks/blocksonly.js",
-    "revision": "5a13235d2de05b2d07f60b2ecb4a897e"
+    "revision": "6d0dc8f8769c3a9aefa48e578831d8c5"
   }, {
     "url": "chunks/blocksonly.js.map",
-    "revision": "5eea7ff9ddba26292f84482e4bc06af0"
+    "revision": "7a6e028c42e4fbc182fe633fc0d490fa"
   }, {
     "url": "chunks/compatibilitytesting.js",
-    "revision": "04839c185c5eefa24043fe049796abf8"
+    "revision": "32cba86a85ce1d9a8d388aee3cecafe5"
   }, {
     "url": "chunks/compatibilitytesting.js.map",
-    "revision": "39a183399c1f12005919a94fea8fee4f"
+    "revision": "c310c761d63fc9ce6893561a7f7a7806"
   }, {
     "url": "chunks/gui.js",
-    "revision": "5aefa8c7b9463508a2f04404064568cd"
+    "revision": "4c30ba9eb3d683daa426293fd303d7ca"
   }, {
     "url": "chunks/gui.js.map",
-    "revision": "527aa5f65bc247dad908c5d1d89dbebf"
+    "revision": "7e770d234551200aacbd5c0193076f72"
   }, {
     "url": "chunks/player.js",
-    "revision": "e2bacb3710a971f5114b2d35b075ceb3"
+    "revision": "eab82478b0530dff01d2a05b7fcc9025"
   }, {
     "url": "chunks/player.js.map",
-    "revision": "6400538b9b9a957b462bcdcd891285cc"
+    "revision": "b57660240c5d0c081059089f8d6d5e72"
   }, {
     "url": "chunks/render.js",
     "revision": "4f6c9ee0cbf63ab44047e5f8a6b5af1e"
@@ -116,6 +116,12 @@ define(['./workbox-74015f45'], (function (workbox) { 'use strict';
   }, {
     "url": "compatibility-testing.html",
     "revision": "de8652a66f28d18e034dc15f9fe05527"
+  }, {
+    "url": "connection-widget/connection-widget.js",
+    "revision": "cb75bed23f659bd64f3615c225164f0f"
+  }, {
+    "url": "connection-widget/connection-widget.js.map",
+    "revision": "ed309df6f76755587530c2949686a98c"
   }, {
     "url": "https://assets.scratch.mit.edu/internalapi/asset/0015433a406a53f00b792424b823268c.png/get/",
     "revision": "0015433a406a53f00b792424b823268c"

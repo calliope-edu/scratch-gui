@@ -69,10 +69,13 @@ const buildInfo = (env = process.env, lock = readLock()) => {
         commit: env.BUILD_COMMIT || git('rev-parse HEAD'),
         builtAt: env.BUILD_AT || new Date().toISOString()
             .replace(/\.\d+Z$/, 'Z'),
-        // Blocks carries neither calliope-ui nor the connection widget yet;
-        // editors that do give {tag, commit} here (tag "" on dev).
+        // Blocks carries no calliope-ui of its own. The connection widget comes
+        // as its prebuilt script beside the root build (docs/connection-widget.md);
+        // the workflow names the widget commit it built (and its tag on live).
         ui: null,
-        widget: null,
+        widget: env.BUILD_WIDGET_COMMIT ?
+            {tag: env.BUILD_WIDGET_TAG || '', commit: env.BUILD_WIDGET_COMMIT} :
+            null,
         // Pinned library forks, name → commit.
         libs: vm ? {'scratch-vm': vm} : {}
     };

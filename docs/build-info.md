@@ -33,8 +33,11 @@ variant (`/editors/blocks/BUILD.json`), with the same values.
 
 - `libs["scratch-vm"]` is the scratch-vm commit `package-lock.json` pins
   (calliope-edu/scratch-vm, branch `calliope-main`, over https).
-- `ui` and `widget` are `null`: Blocks carries neither calliope-ui nor the
-  connection widget yet.
+- `ui` is `null`: Blocks carries no calliope-ui of its own.
+- `widget` is `{ "tag": "", "commit": "…" }` at the root, the connection
+  widget commit the root build carries
+  ([connection-widget.md](connection-widget.md)), and `null` in the Campus
+  variant, which has no widget (and locally, without `BUILD_WIDGET_COMMIT`).
 
 Builds before this format (up to `calliope-v1.0.0`) carry the older shape
 (`name`, `ref`, `source`, `scratchVm`, `base`, `built`); Campus' version
@@ -61,8 +64,8 @@ menu's white text:
 - dev: a framed `dev` mark, then `calliope-main · a1b2c3d`
 - local: a framed `local` mark, then the branch and commit
 
-Blocks has no second line (calliope-ui and widget states) until it carries
-them.
+The root build has a second line with the widget state (`Widget 9e8d7c6`);
+the Campus variant has none.
 
 ## In Campus
 

@@ -85,25 +85,25 @@ define(['./workbox-74015f45'], (function (workbox) { 'use strict';
     "revision": "f9959495d430b281fe7b907b2b37b81c"
   }, {
     "url": "chunks/blocksonly.js",
-    "revision": "6d0dc8f8769c3a9aefa48e578831d8c5"
+    "revision": "1d85c4e385bce312c8ffe01dd784c23a"
   }, {
     "url": "chunks/blocksonly.js.map",
     "revision": "7a6e028c42e4fbc182fe633fc0d490fa"
   }, {
     "url": "chunks/compatibilitytesting.js",
-    "revision": "32cba86a85ce1d9a8d388aee3cecafe5"
+    "revision": "6168094bd9e106639acadd4fe0e3105a"
   }, {
     "url": "chunks/compatibilitytesting.js.map",
     "revision": "c310c761d63fc9ce6893561a7f7a7806"
   }, {
     "url": "chunks/gui.js",
-    "revision": "4c30ba9eb3d683daa426293fd303d7ca"
+    "revision": "faea2b6a4a985e138e3b6d148b77b86c"
   }, {
     "url": "chunks/gui.js.map",
     "revision": "7e770d234551200aacbd5c0193076f72"
   }, {
     "url": "chunks/player.js",
-    "revision": "eab82478b0530dff01d2a05b7fcc9025"
+    "revision": "21ff65e1a70cb8eb0b341f66de8f7adf"
   }, {
     "url": "chunks/player.js.map",
     "revision": "b57660240c5d0c081059089f8d6d5e72"
@@ -118,7 +118,7 @@ define(['./workbox-74015f45'], (function (workbox) { 'use strict';
     "revision": "de8652a66f28d18e034dc15f9fe05527"
   }, {
     "url": "connection-widget/connection-widget.js",
-    "revision": "cb75bed23f659bd64f3615c225164f0f"
+    "revision": "9672fd17e26d40d8e4d82e5f618d01f7"
   }, {
     "url": "connection-widget/connection-widget.js.map",
     "revision": "ed309df6f76755587530c2949686a98c"
@@ -4120,10 +4120,10 @@ define(['./workbox-74015f45'], (function (workbox) { 'use strict';
     "revision": "56a09dcabb1707eda9fd23391d01f5a9"
   }, {
     "url": "lib.min.js",
-    "revision": "f0c97bcf0701a023b45219c799816fe8"
+    "revision": "1b161a4cd3dfb809e0ab93b15947ecd8"
   }, {
     "url": "lib.min.js.map",
-    "revision": "91b2d9df1459794f4fbfdaaca575a434"
+    "revision": "3ddd95ef8a7f21c5c395c7722b63daa7"
   }, {
     "url": "player.html",
     "revision": "48c53f28ee0af364f064c09b470006cf"

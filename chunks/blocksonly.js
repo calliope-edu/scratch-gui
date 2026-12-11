@@ -31141,7 +31141,7 @@ var parseBuildInfo = function parseBuildInfo(json) {
     return fallback;
   }
 };
-var buildInfo = parseBuildInfo("{\"channel\":\"dev\",\"version\":\"calliope-main\",\"commit\":\"039ba8d23ae4ce468f1116a85df448477750e400\",\"builtAt\":\"2026-12-11T09:37:44Z\",\"ui\":null,\"widget\":{\"tag\":\"\",\"commit\":\"40509432157ff0cc14b55347e4bf87dd58eff20b\"},\"libs\":{\"scratch-vm\":\"9115be5e796b340e87cd8ce0df5dc30575213c37\"}}");
+var buildInfo = parseBuildInfo("{\"channel\":\"dev\",\"version\":\"calliope-main\",\"commit\":\"f5a82e66aa9f459e6ea971420987d12b80bb2e0e\",\"builtAt\":\"2026-12-11T10:53:58Z\",\"ui\":null,\"widget\":{\"tag\":\"\",\"commit\":\"40509432157ff0cc14b55347e4bf87dd58eff20b\"},\"libs\":{\"scratch-vm\":\"bfe5c80737981cf4aecb7f1014e43e2c8742604a\"}}");
 var shortCommit = function shortCommit(commit) {
   return (commit || '').slice(0, 7);
 };

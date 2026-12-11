@@ -85,25 +85,25 @@ define(['./workbox-74015f45'], (function (workbox) { 'use strict';
     "revision": "f9959495d430b281fe7b907b2b37b81c"
   }, {
     "url": "chunks/blocksonly.js",
-    "revision": "1d85c4e385bce312c8ffe01dd784c23a"
+    "revision": "6cb702b9d7e8214ed69e43114caf5808"
   }, {
     "url": "chunks/blocksonly.js.map",
     "revision": "7a6e028c42e4fbc182fe633fc0d490fa"
   }, {
     "url": "chunks/compatibilitytesting.js",
-    "revision": "6168094bd9e106639acadd4fe0e3105a"
+    "revision": "9702928bb8e76dcec15edaf816d21c65"
   }, {
     "url": "chunks/compatibilitytesting.js.map",
     "revision": "c310c761d63fc9ce6893561a7f7a7806"
   }, {
     "url": "chunks/gui.js",
-    "revision": "faea2b6a4a985e138e3b6d148b77b86c"
+    "revision": "427e3fbabffcf431e3e879c084c992d4"
   }, {
     "url": "chunks/gui.js.map",
     "revision": "7e770d234551200aacbd5c0193076f72"
   }, {
     "url": "chunks/player.js",
-    "revision": "21ff65e1a70cb8eb0b341f66de8f7adf"
+    "revision": "1ba9f221f28d153fef8029a59d5025b0"
   }, {
     "url": "chunks/player.js.map",
     "revision": "b57660240c5d0c081059089f8d6d5e72"
@@ -118,7 +118,7 @@ define(['./workbox-74015f45'], (function (workbox) { 'use strict';
     "revision": "de8652a66f28d18e034dc15f9fe05527"
   }, {
     "url": "connection-widget/connection-widget.js",
-    "revision": "9672fd17e26d40d8e4d82e5f618d01f7"
+    "revision": "1038eab0b288ecdac31463e7a0a584cd"
   }, {
     "url": "connection-widget/connection-widget.js.map",
     "revision": "ed309df6f76755587530c2949686a98c"

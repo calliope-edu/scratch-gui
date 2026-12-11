@@ -1,11 +1,11 @@
 {
   "channel": "dev",
   "version": "calliope-main",
-  "commit": "f5a82e66aa9f459e6ea971420987d12b80bb2e0e",
-  "builtAt": "2026-12-11T10:53:58Z",
+  "commit": "f7781a84860a8a0ee968806e093d204df774ffbd",
+  "builtAt": "2026-12-11T11:37:57Z",
   "ui": null,
   "widget": null,
   "libs": {
-    "scratch-vm": "bfe5c80737981cf4aecb7f1014e43e2c8742604a"
+    "scratch-vm": "eb4621965d95c4a8225d304a931be0c7c75a705a"
   }
 }
